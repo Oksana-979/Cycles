@@ -7,7 +7,7 @@ l = 0  # счетчик отрицательный
 num = 123
 while num != 0:
     num = int(input('Введите число: '))
-if num > 0:
-    r = r + 1
-elif num < 0:
-    l = l + 1
+    if num > 0:
+        r = r + 1
+    elif num < 0:
+        l = l + 1
